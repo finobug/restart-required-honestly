@@ -5,8 +5,7 @@ import sys
 
 LINE = (
     "Restart required: we replaced the tool you were using with one you "
-    "never asked for, and 'Remind me later' means we ask again "
-    "mid-presentation."
+    "never asked for, and 'Remind me later' just reschedules this ambush."
 )
 
 
